@@ -507,8 +507,8 @@ Créditos de imágenes (no se leen en voz alta): Muñoz Marín, M. S. Trikosko (
   title(s, "Soberanía: independencia plena o pacto de asociación");
   leaderTable(s, [
     ["albizu.jpg", "Pedro Albizu Campos", "Partido Nacionalista", "Precursor; insurrección de 1950. No participó en plebiscitos"],
-    [null, "Gilberto Concepción de Gracia", "Fundó el PIP (1946)", "Senador en 1952 y 1956", "GCG"],
-    [null, "Rubén Berríos Martínez", "Presidente del PIP", "Desobediencia civil en Culebra (1971) y Vieques", "RBM"],
+    ["concepcion.jpg", "Gilberto Concepción de Gracia", "Fundó el PIP (1946)", "Senador en 1952 y 1956"],
+    ["berrios.jpg", "Rubén Berríos Martínez", "Presidente del PIP", "Desobediencia civil en Culebra (1971) y Vieques"],
     ["martin.jpg", "Fernando Martín", "Dirigente del PIP", "Candidato a gobernador; senador"],
     ["mls.jpg", "María de Lourdes Santiago", "Vicepresidenta del PIP", "Primera senadora del PIP (2004)"],
     ["dalmau.jpg", "Juan Dalmau Ramírez", "Candidato a gobernador", "30.77 % en 2024"],
@@ -523,10 +523,10 @@ Créditos de imágenes (no se leen en voz alta): Muñoz Marín, M. S. Trikosko (
   finish(s, {
     title: "Líderes del independentismo y de la libre asociación", time: "0:45", src: ["ep_1950", "ep_gcg", "ep_vieques", "wk_martin", "wk_mls", "cee24g", "wk_mus", "wapa13"],
     screen: ["Tabla de seis líderes independentistas", "Recuadro de libre asociación: votos, exponentes y diferencias"],
-    visual: "Tabla de líderes con retratos (Concepción de Gracia y Berríos sin fotografía de licencia libre disponible).",
+    visual: "Tabla de líderes con retratos (las fotografías de Concepción de Gracia y Berríos fueron aportadas por el estudiante).",
     notes: `[10:10–10:55 · 45 s] En el independentismo distingo precursores y participantes. Pedro Albizu Campos, líder del Partido Nacionalista, encabezó la insurrección de 1950 y no participó en plebiscitos. Gilberto Concepción de Gracia fundó el PIP en 1946. Rubén Berríos lo presidió durante décadas y practicó la desobediencia civil en Culebra y Vieques. Fernando Martín y María de Lourdes Santiago han sido figuras legislativas del partido, y Juan Dalmau obtuvo 30.77 % como candidato a gobernador en 2024. La libre asociación, en cambio, busca soberanía con un pacto con Estados Unidos; la promovieron grupos como el Movimiento Unión Soberanista y ALAS.
 
-Créditos de imágenes (no se leen en voz alta): Albizu Campos (c. 1916, DP); F. Martín, Robbs237 (2023, CC BY-SA 4.0); M. de L. Santiago y J. Dalmau, Senado de Puerto Rico (DP); vía Wikimedia Commons. No se halló fotografía de licencia libre de Concepción de Gracia ni de Berríos.`,
+Créditos de imágenes (no se leen en voz alta): Albizu Campos (c. 1916, DP); F. Martín, Robbs237 (2023, CC BY-SA 4.0); M. de L. Santiago y J. Dalmau, Senado de Puerto Rico (DP); vía Wikimedia Commons. G. Concepción de Gracia y R. Berríos Martínez: fotografías aportadas por el estudiante para uso educativo; fuente original no identificada.`,
   });
 }
 

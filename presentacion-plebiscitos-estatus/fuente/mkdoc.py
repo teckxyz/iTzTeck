@@ -48,7 +48,7 @@ for x in [
  'Luis Muñoz Marín y Dwight D. Eisenhower, San Juan, 1960: Marion S. Trikosko, U.S. News & World Report, Biblioteca del Congreso (sin restricciones conocidas).',
  'Papeletas de 2012 y 2017: papeletas modelo de la CEE reproducidas por el Congressional Research Service (Garrett, 2024; Garrett, 2017), dominio público. Papeleta de 2020: CEE, Informe estadístico EG2020. Papeleta de 2024: CEE, papeleta modelo.',
  'Retratos (Wikimedia Commons salvo indicación): Luis A. Ferré, Gobierno de PR, 1969, DP; Carlos Romero Barceló, DP; Pedro Rosselló, Gobierno de PR, 1993, DP; Luis Fortuño, Pedro Pierluisi y Jenniffer González Colón, retratos oficiales de la Cámara de Representantes de EE. UU., DP (repositorio unitedstates/images); Ricardo Rosselló, World Travel & Tourism Council, 2019, CC BY-SA 4.0; Luis Muñoz Marín, M. S. Trikosko, 1960, DP; Roberto Sánchez Vilella, 1958, DP; Rafael Hernández Colón, Gobierno de PR, 1973, DP; Sila María Calderón, Robert D. Ward (Departamento de Defensa), 2001, DP; Aníbal Acevedo Vilá, Cámara de Representantes de EE. UU., DP; Alejandro García Padilla, retrato oficial, DP; Pedro Albizu Campos, c. 1916, DP; Fernando Martín, Robbs237, 2023, CC BY-SA 4.0; María de Lourdes Santiago y Juan Dalmau, Senado de Puerto Rico, DP.',
- 'No se halló fotografía de licencia libre de Gilberto Concepción de Gracia ni de Rubén Berríos Martínez; en su lugar se muestran sus iniciales.']:
+ 'Gilberto Concepción de Gracia y Rubén Berríos Martínez: fotografías aportadas por el estudiante para uso educativo; fuente original no identificada (completar autor y origen si se conocen).']:
     doc.add_paragraph(x, style='List Bullet')
 doc.add_heading('Referencias',1)
 for r in d['refs']:
