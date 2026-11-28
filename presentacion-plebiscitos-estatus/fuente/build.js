@@ -1,4 +1,4 @@
-// «Los plebiscitos de estatus político de Puerto Rico» — generador (pptxgenjs)
+// “Los plebiscitos de estatus político de Puerto Rico” — generador (pptxgenjs)
 // Letra mínima 14 pt, una sola tipografía (Calibri), 16:9, notas con tiempos, APA 7.
 const pptxgen = require("pptxgenjs");
 const path = require("path");
@@ -36,7 +36,7 @@ const DOC = []; // datos para el documento de entrega
 const CITED = new Set();
 let section = "";
 function slide(master, sec) { if (sec !== section) { pres.addSection({ title: sec }); section = sec; } return pres.addSlide({ masterName: master, sectionTitle: sec }); }
-function chk(o, w) { const f = o.fontSize == null ? MIN : o.fontSize; if (f < MIN) throw new Error(`Letra ${f} pt en «${w}»`); }
+function chk(o, w) { const f = o.fontSize == null ? MIN : o.fontSize; if (f < MIN) throw new Error(`Letra ${f} pt en “${w}”`); }
 function T(s, text, o) {
   const opts = Object.assign({ fontFace: FONT, fontSize: MIN, margin: 0, isTextBox: true }, o);
   chk(opts, typeof text === "string" ? text.slice(0, 40) : "runs");
@@ -99,7 +99,7 @@ function barChart(s, labels, values, colors, o) {
     T(s, r[0].toUpperCase(), { x: 0.7, y, w: 1.6, h: 0.4, bold: true, charSpacing: 2, color: RED === "" ? SKY : "F2A7B1", valign: "middle" });
     T(s, r[1], { x: 2.3, y, w: 4.1, h: 0.4, fontSize: 17, color: WHITE, valign: "middle", objectName: "Portada " + r[0] });
   });
-  const notes = `[0:00–0:20 · 20 s] Buenos días. Mi nombre es Miguel A. Caraballo Rodríguez. Presento «Los plebiscitos de estatus político de Puerto Rico», un recorrido desde la fundación del Estado Libre Asociado, en 1952, hasta hoy, para entender por qué la pregunta del estatus sigue abierta.`;
+  const notes = `[0:00–0:20 · 20 s] Buenos días. Mi nombre es Miguel A. Caraballo Rodríguez. Presento “Los plebiscitos de estatus político de Puerto Rico”, un recorrido desde la fundación del Estado Libre Asociado, en 1952, hasta hoy, para entender por qué la pregunta del estatus sigue abierta.`;
   s.addNotes(notes + "");
   DOC.push({ n: 1, title: "Portada", screen: ["Título y subtítulo", "Estudiante (Miguel A. Caraballo Rodríguez), curso (POSC 355) y profesor (Jaime Darío Vélez Ramos)"], visual: "Fotografía del Capitolio de Puerto Rico (Brad Clinesmith, 2016, CC BY-SA 2.0).", notes, time: "0:20", cites: "Crédito de la imagen en pantalla." });
 }
@@ -203,12 +203,12 @@ Mi objetivo es explicar el origen del debate, analizar cada plebiscito con cifra
     T(s, st[1], { x: 8.75, y, w: 4.0, h: 0.56, color: WHITE, valign: "middle" });
   });
   box(s, { x: 6.45, y: 5.9, w: 6.3, h: 0.85, fill: { color: "102F66" } }, "Cita Truman");
-  T(s, "Truman: la Constitución fue adoptada «por una abrumadora mayoría» (1952).", { x: 6.65, y: 5.9, w: 6.0, h: 0.85, italic: true, color: WHITE, valign: "middle" });
+  T(s, "Truman: la Constitución fue adoptada “por una abrumadora mayoría” (1952).", { x: 6.65, y: 5.9, w: 6.0, h: 0.85, italic: true, color: WHITE, valign: "middle" });
   finish(s, {
     title: "Fundación del Estado Libre Asociado (1952)", time: "0:40", dark: true, src: ["truman", "ep_munoz", "garrett24"],
     screen: ["Proceso en seis pasos: Ley 600 → referéndum de 1951 → Convención → referéndum de 1952 → aprobación del Congreso → proclamación del 25 de julio", "Cita del mensaje de Truman"],
     visual: "Fotografía histórica de Muñoz Marín con Eisenhower (1960, Biblioteca del Congreso) y diagrama de proceso.",
-    notes: `[2:40–3:20 · 40 s] El proceso culminó en 1952. El 4 de junio de 1951, el electorado aceptó la Ley 600; luego, una Convención Constituyente redactó la Constitución, aprobada en referéndum el 3 de marzo de 1952 por lo que el presidente Truman llamó «una abrumadora mayoría». El Congreso la aprobó con enmiendas y Luis Muñoz Marín, primer gobernador electo, proclamó el Estado Libre Asociado el 25 de julio. Para sus defensores fue un pacto; para sus críticos, la isla siguió sujeta al Congreso. Ese desacuerdo explica los plebiscitos posteriores.`,
+    notes: `[2:40–3:20 · 40 s] El proceso culminó en 1952. El 4 de junio de 1951, el electorado aceptó la Ley 600; luego, una Convención Constituyente redactó la Constitución, aprobada en referéndum el 3 de marzo de 1952 por lo que el presidente Truman llamó “una abrumadora mayoría”. El Congreso la aprobó con enmiendas y Luis Muñoz Marín, primer gobernador electo, proclamó el Estado Libre Asociado el 25 de julio. Para sus defensores fue un pacto; para sus críticos, la isla siguió sujeta al Congreso. Ese desacuerdo explica los plebiscitos posteriores.`,
   });
 }
 
@@ -231,12 +231,12 @@ Mi objetivo es explicar el origen del debate, analizar cada plebiscito con cifra
   ];
   s.addTable(rows, { x: 0.6, y: 1.5, w: 12.15, colW: [2.0, 2.35, 2.55, 2.85, 2.4], rowH: [0.45, 0.95, 0.95, 0.85, 0.95], fontFace: FONT, valign: "middle", margin: [3, 6, 3, 6], border: { type: "solid", pt: 0.75, color: LINE }, objectName: "Tabla de alternativas" });
   box(s, { x: 0.6, y: 6.05, w: 12.15, h: 0.7, fill: { color: PAPER } }, "Nota ELA mejorado");
-  T(s, "Nota: el «ELA mejorado» o «culminado» fue considerado incompatible con la Constitución por senadores federales (2010) y por el Departamento de Justicia (2017).", { x: 0.8, y: 6.05, w: 11.8, h: 0.7, color: NAVY, valign: "middle" });
+  T(s, "Nota: el “ELA mejorado” o “culminado” fue considerado incompatible con la Constitución por senadores federales (2010) y por el Departamento de Justicia (2017).", { x: 0.8, y: 6.05, w: 11.8, h: 0.7, color: NAVY, valign: "middle" });
   finish(s, {
     title: "Alternativas de estatus político", time: "0:40", src: ["garrett24", "const"],
-    screen: ["Tabla comparativa: ELA, estadidad, independencia y libre asociación", "Columnas: soberanía, ciudadanía, representación y base jurídica", "Nota sobre el «ELA mejorado»"],
+    screen: ["Tabla comparativa: ELA, estadidad, independencia y libre asociación", "Columnas: soberanía, ciudadanía, representación y base jurídica", "Nota sobre el “ELA mejorado”"],
     visual: "Tabla explicativa de diferencias políticas y jurídicas (requerida).",
-    notes: `[3:20–4:00 · 40 s] Antes de las consultas conviene precisar las alternativas. El ELA actual mantiene a Puerto Rico como territorio bajo la autoridad del Congreso, con ciudadanía otorgada por ley. La estadidad lo convertiría en estado, con dos senadores, representantes con voto y voto presidencial. La independencia crearía una república soberana. La libre asociación también implica soberanía, pero con un pacto negociado con Estados Unidos, como los de Micronesia o Palau. Por último, el llamado «ELA mejorado» ha sido cuestionado por senadores federales y por el Departamento de Justicia.`,
+    notes: `[3:20–4:00 · 40 s] Antes de las consultas conviene precisar las alternativas. El ELA actual mantiene a Puerto Rico como territorio bajo la autoridad del Congreso, con ciudadanía otorgada por ley. La estadidad lo convertiría en estado, con dos senadores, representantes con voto y voto presidencial. La independencia crearía una república soberana. La libre asociación también implica soberanía, pero con un pacto negociado con Estados Unidos, como los de Micronesia o Palau. Por último, el llamado “ELA mejorado” ha sido cuestionado por senadores federales y por el Departamento de Justicia.`,
   });
 }
 
@@ -297,7 +297,7 @@ Mi objetivo es explicar el origen del debate, analizar cada plebiscito con cifra
 {
   const s = slide("CLARO", "Los plebiscitos");
   kicker(s, "PLEBISCITO 3 · 13 DE DICIEMBRE DE 1998");
-  title(s, "1998: «Ninguna de las anteriores» supera a todas");
+  title(s, "1998: “Ninguna de las anteriores” supera a todas");
   const cols = [["1", "ELA territorial", 993, "0.1 %", OPT.ELA], ["2", "Libre asociación", 4536, "0.3 %", OPT.LA], ["3", "Estadidad", 728157, "46.5 %", OPT.EST], ["4", "Independencia", 39838, "2.5 %", OPT.IND], ["5", "Ninguna de las anteriores", 787900, "50.3 %", OPT.NIN]];
   cols.forEach((c, i) => {
     const x = 0.6 + i * 2.47, w = 2.3;
@@ -311,14 +311,14 @@ Mi objetivo es explicar el origen del debate, analizar cada plebiscito con cifra
   ficha(s, [
     ["Gobernador", "Pedro Rosselló (PNP)"],
     ["Contexto", "La Cámara federal aprobó H.R. 856 por 209–208 (marzo de 1998)"],
-    ["Controversia", "El PPD rechazó la definición «territorial» del ELA e hizo campaña por la quinta columna"],
+    ["Controversia", "El PPD rechazó la definición “territorial” del ELA e hizo campaña por la quinta columna"],
     ["Participación", "71.3 % de 2,197,824 inscritos · porcentajes sobre el total de papeletas"],
   ], 0.6, 4.15, 12.15, 0.6, { labelW: 1.9 });
   finish(s, {
     title: "Plebiscito de 1998", time: "0:40", src: ["alv98", "crs13"],
     screen: ["Cinco columnas con porcentajes y votos", "Ficha: gobernador, contexto federal, controversia, participación"],
     visual: "Recreación de las cinco columnas de la papeleta con resultados; ficha técnica.",
-    notes: `[5:20–6:00 · 40 s] En marzo de 1998, la Cámara federal aprobó el proyecto Young por 209 a 208 votos, aunque el Senado no lo consideró. En diciembre, el gobierno de Rosselló celebró una consulta de cinco columnas. El PPD rechazó que el ELA se definiera como «territorial» y su liderato hizo campaña por la quinta columna, «Ninguna de las anteriores», que ganó con 50.3 %. La estadidad obtuvo 46.5 % y la participación fue de 71.3 %. En la práctica, fue un voto de protesta contra el diseño de la papeleta.`,
+    notes: `[5:20–6:00 · 40 s] En marzo de 1998, la Cámara federal aprobó el proyecto Young por 209 a 208 votos, aunque el Senado no lo consideró. En diciembre, el gobierno de Rosselló celebró una consulta de cinco columnas. El PPD rechazó que el ELA se definiera como “territorial” y su liderato hizo campaña por la quinta columna, “Ninguna de las anteriores”, que ganó con 50.3 %. La estadidad obtuvo 46.5 % y la participación fue de 71.3 %. En la práctica, fue un voto de protesta contra el diseño de la papeleta.`,
   });
 }
 
@@ -347,13 +347,13 @@ Mi objetivo es explicar el origen del debate, analizar cada plebiscito con cifra
     ["Gobernador", "Luis Fortuño (PNP); consulta junto a las elecciones generales"],
     ["Resultados", "P1: No 54.0 %. P2: estadidad 834,191 votos (61.2 % de los válidos)"],
     ["Participación", "78.2 % · 498,604 respuestas en blanco en la P2"],
-    ["Consecuencia", "Legislatura y gobernador García Padilla: «no concluyente»; Congreso asigna $2.5 millones (2014)"],
+    ["Consecuencia", "Legislatura y gobernador García Padilla: “no concluyente”; Congreso asigna $2.5 millones (2014)"],
   ], 4.5, 4.6, 8.25, 0.55, { dark: true, labelW: 1.65 });
   finish(s, {
     title: "Plebiscito de 2012", time: "0:45", dark: true, src: ["alv12", "garrett24"],
     screen: ["Papeleta modelo original de 2012", "Gráfica de las dos preguntas (con y sin votos en blanco)", "Ficha: gobernador, resultados, participación, consecuencia"],
     visual: "Imagen de la papeleta modelo de la CEE (2012) y gráfica de barras apiladas.",
-    notes: `[6:00–6:45 · 45 s] En 2012, bajo Luis Fortuño, la consulta coincidió con las elecciones generales y tuvo dos preguntas. En la primera, 54 % dijo que no deseaba mantener la condición territorial. En la segunda, la estadidad obtuvo 834,191 votos, 61.2 % de los votos válidos. Sin embargo, hubo 498,604 respuestas en blanco, que el CRS describe como votos de protesta; si se cuentan, la estadidad baja a 44.4 %. La Legislatura y el gobernador Alejandro García Padilla declararon los resultados «no concluyentes», y en 2014 el Congreso asignó 2.5 millones de dólares para una futura consulta avalada por el Departamento de Justicia.`,
+    notes: `[6:00–6:45 · 45 s] En 2012, bajo Luis Fortuño, la consulta coincidió con las elecciones generales y tuvo dos preguntas. En la primera, 54 % dijo que no deseaba mantener la condición territorial. En la segunda, la estadidad obtuvo 834,191 votos, 61.2 % de los votos válidos. Sin embargo, hubo 498,604 respuestas en blanco, que el CRS describe como votos de protesta; si se cuentan, la estadidad baja a 44.4 %. La Legislatura y el gobernador Alejandro García Padilla declararon los resultados “no concluyentes”, y en 2014 el Congreso asignó 2.5 millones de dólares para una futura consulta avalada por el Departamento de Justicia.`,
   });
 }
 
@@ -376,7 +376,7 @@ Mi objetivo es explicar el origen del debate, analizar cada plebiscito con cifra
     ["Base legal", "Ley 7-2017, enmendada tras la objeción federal"],
     ["Reacción federal", "El Departamento de Justicia no avaló la papeleta (13 de abril de 2017)"],
     ["Boicot", "PPD, PIP y otros grupos llamaron a no votar"],
-    ["Consecuencia", "Comisión de Igualdad («Plan Tennessee», Ley 30-2017)"],
+    ["Consecuencia", "Comisión de Igualdad (“Plan Tennessee”, Ley 30-2017)"],
   ], 6.4, 1.5, 6.35, 0.98, { labelW: 1.9 });
   finish(s, {
     title: "Plebiscito de 2017", time: "0:40", src: ["alv17", "garrett17", "garrett24", "ph17"],
@@ -392,7 +392,7 @@ Mi objetivo es explicar el origen del debate, analizar cada plebiscito con cifra
 {
   const s = slide("OSCURO", "Los plebiscitos");
   kicker(s, "PLEBISCITO 6 · 3 DE NOVIEMBRE DE 2020", true);
-  title(s, "2020: la primera pregunta de «Sí» o «No»");
+  title(s, "2020: la primera pregunta de “Sí” o “No”");
   s.addImage({ path: A("papeleta2020.jpg"), x: 0.6, y: 1.5, w: 6.0, h: 6.0 * 906 / 1512, altText: "Papeleta modelo del plebiscito de 2020", objectName: "Papeleta 2020" });
   T(s, "Papeleta de muestra del plebiscito de 2020 (CEE, s.f.).", { x: 0.6, y: 5.15, w: 6.0, h: 0.4, color: SKY });
   const sx = 6.95, sw = 5.8, siW = sw * 0.5252;
@@ -413,7 +413,7 @@ Mi objetivo es explicar el origen del debate, analizar cada plebiscito con cifra
     title: "Plebiscito de 2020", time: "0:40", dark: true, src: ["cee20", "ley51", "ley165", "prr20", "garrett24"],
     screen: ["Papeleta de muestra original de 2020", "Barra de resultados: Sí 52.52 %, No 47.48 %", "Ficha: gobernadora, pregunta, participación, reacción federal, consecuencia"],
     visual: "Imagen de la papeleta oficial de muestra (CEE, 2020) y barra de resultados.",
-    notes: `[7:25–8:05 · 40 s] En 2020, bajo la gobernadora Wanda Vázquez, la Ley 51 planteó por primera vez una pregunta de «Sí» o «No» sobre la admisión inmediata como estado, junto a las elecciones generales. Según el informe de la Comisión Estatal de Elecciones, el «Sí» obtuvo 52.52 % y el «No», 47.48 %. El Departamento de Justicia tampoco aprobó esta papeleta. Aun así, el resultado sirvió de base para la Ley 165 de 2020 y para nuevos proyectos de estatus en el Congreso, incluido el que la Cámara aprobaría en 2022.`,
+    notes: `[7:25–8:05 · 40 s] En 2020, bajo la gobernadora Wanda Vázquez, la Ley 51 planteó por primera vez una pregunta de “Sí” o “No” sobre la admisión inmediata como estado, junto a las elecciones generales. Según el informe de la Comisión Estatal de Elecciones, el “Sí” obtuvo 52.52 % y el “No”, 47.48 %. El Departamento de Justicia tampoco aprobó esta papeleta. Aun así, el resultado sirvió de base para la Ley 165 de 2020 y para nuevos proyectos de estatus en el Congreso, incluido el que la Cámara aprobaría en 2022.`,
   });
 }
 
@@ -486,17 +486,17 @@ Créditos de imágenes (no se leen en voz alta): Ferré, Gobierno de PR (1969, D
   leaderTable(s, [
     ["munoz.jpg", "Luis Muñoz Marín", "Fundó el PPD (1938); gobernador 1949–1965", "Arquitecto del ELA (1952); defendió el ELA en 1967"],
     ["sanchezvilella.jpg", "Roberto Sánchez Vilella", "Gobernador 1965–1969", "Gobernador durante el plebiscito de 1967"],
-    ["hernandezcolon.jpg", "Rafael Hernández Colón", "Gobernador 1973–1977 y 1985–1993", "«Nuevo Pacto»; en 1991 buscó una consulta avalada por el Congreso"],
+    ["hernandezcolon.jpg", "Rafael Hernández Colón", "Gobernador 1973–1977 y 1985–1993", "“Nuevo Pacto”; en 1991 buscó una consulta avalada por el Congreso"],
     ["calderon.jpg", "Sila María Calderón", "Gobernadora 2001–2005", "Primera mujer gobernadora; gobernó por el PPD"],
     ["acevedo.jpg", "Aníbal Acevedo Vilá", "Comisionado 2001–2005; gobernador 2005–2009", "Defendió un ELA mejorado"],
-    ["garciapadilla.jpg", "Alejandro García Padilla", "Gobernador 2013–2017", "Respaldó declarar «no concluyente» el resultado de 2012"],
+    ["garciapadilla.jpg", "Alejandro García Padilla", "Gobernador 2013–2017", "Respaldó declarar “no concluyente” el resultado de 2012"],
   ], 0.6, 1.45, 12.15, 0.75, 0.8, true);
   T(s, "Visiones internas: ELA actual frente a un ELA desarrollado o soberano.", { x: 0.6, y: 6.42, w: 12.1, h: 0.4, italic: true, color: SKY });
   finish(s, {
     title: "Principales líderes del movimiento estadolibrista", time: "0:40", dark: true, src: ["ep_munoz", "ep_rhc", "ep_gob", "nga_acevedo", "nga_sv", "garrett24"],
     screen: ["Tabla de seis líderes con fotografía, trayectoria y aportación", "Nota sobre visiones internas del ELA"],
     visual: "Tabla de líderes con retratos.",
-    notes: `[9:30–10:10 · 40 s] En el estadolibrismo, Luis Muñoz Marín fundó el PPD en 1938 y fue el arquitecto del ELA. Roberto Sánchez Vilella gobernaba durante el plebiscito de 1967. Rafael Hernández Colón propuso el «Nuevo Pacto» y, en 1991, buscó una consulta avalada por el Congreso. Sila María Calderón fue la primera mujer gobernadora. Aníbal Acevedo Vilá defendió un ELA mejorado, y Alejandro García Padilla respaldó declarar no concluyente el resultado de 2012. Dentro del movimiento coexisten dos visiones: conservar el ELA actual o desarrollarlo hacia mayor soberanía.
+    notes: `[9:30–10:10 · 40 s] En el estadolibrismo, Luis Muñoz Marín fundó el PPD en 1938 y fue el arquitecto del ELA. Roberto Sánchez Vilella gobernaba durante el plebiscito de 1967. Rafael Hernández Colón propuso el “Nuevo Pacto” y, en 1991, buscó una consulta avalada por el Congreso. Sila María Calderón fue la primera mujer gobernadora. Aníbal Acevedo Vilá defendió un ELA mejorado, y Alejandro García Padilla respaldó declarar no concluyente el resultado de 2012. Dentro del movimiento coexisten dos visiones: conservar el ELA actual o desarrollarlo hacia mayor soberanía.
 
 Créditos de imágenes (no se leen en voz alta): Muñoz Marín, M. S. Trikosko (1960, Biblioteca del Congreso, DP); Sánchez Vilella (1958, DP); Hernández Colón, Gobierno de PR (1973, DP); Calderón, R. D. Ward, Departamento de Defensa (2001, DP); Acevedo Vilá, Cámara de Representantes de EE. UU. (DP); García Padilla, retrato oficial (DP); vía Wikimedia Commons.`,
   });
@@ -516,7 +516,7 @@ Créditos de imágenes (no se leen en voz alta): Muñoz Marín, M. S. Trikosko (
   box(s, { x: 8.45, y: 1.45, w: 4.3, h: 5.15, fill: { color: PAPER } }, "Libre asociación");
   T(s, "LIBRE ASOCIACIÓN", { x: 8.65, y: 1.55, w: 3.9, h: 0.32, bold: true, charSpacing: 2, color: OPT.LA === "" ? BLUE : "8A6D0E" });
   T(s, [
-    { text: "Opción en 1998 (0.3 %), 2012 («ELA soberano», 33.3 %) y 2024 (29.57 %).", options: { bullet: true, breakLine: true } },
+    { text: "Opción en 1998 (0.3 %), 2012 (“ELA soberano”, 33.3 %) y 2024 (29.57 %).", options: { bullet: true, breakLine: true } },
     { text: "Exponentes: Movimiento Unión Soberanista (2010–2012) y la Alianza pro Libre Asociación Soberana (ALAS).", options: { bullet: true, breakLine: true } },
     { text: "Diferencia: ambas son soberanas; la libre asociación mantiene un pacto con EE. UU.", options: { bullet: true } },
   ], { x: 8.65, y: 1.95, w: 3.95, h: 4.5, color: NAVY, valign: "top", paraSpaceAfter: 8 });
@@ -542,7 +542,7 @@ Créditos de imágenes (no se leen en voz alta): Albizu Campos (c. 1916, DP); F.
   const data = [
     ["1967", "23 jul.", "Sánchez Vilella", "ELA, estadidad, independencia", "ELA", "60.4 %", "≈ 66 %"],
     ["1993", "14 nov.", "P. Rosselló", "ELA, estadidad, independencia", "ELA", "48.6 %*", "73.5 %"],
-    ["1998", "13 dic.", "P. Rosselló", "5 columnas, con «Ninguna»", "Ninguna", "50.3 %*", "71.3 %"],
+    ["1998", "13 dic.", "P. Rosselló", "5 columnas, con “Ninguna”", "Ninguna", "50.3 %*", "71.3 %"],
     ["2012", "6 nov.", "Fortuño", "2 preguntas (territorio; no territoriales)", "No / Estadidad", "54.0 % / 61.2 %", "78.2 %"],
     ["2017", "11 jun.", "R. Rosselló", "Estadidad, LA/independencia, territorio", "Estadidad", "97.1 %", "23.2 %"],
     ["2020", "3 nov.", "Vázquez", "Estadidad: Sí o No", "Sí", "52.5 %", "≈ 54.7 %"],
@@ -555,7 +555,7 @@ Créditos de imágenes (no se leen en voz alta): Albizu Campos (c. 1916, DP); F.
     title: "Comparación histórica: tabla de los siete plebiscitos", time: "0:40", dark: true, src: ["alv67", "alv93", "alv98", "alv12", "alv17", "cee20", "cee25", "wk67"],
     screen: ["Tabla comparativa con año, fecha, gobernador, alternativas, ganadora, porcentaje y participación", "Advertencia metodológica"],
     visual: "Tabla comparativa de todos los plebiscitos (requerida).",
-    notes: `[10:55–11:35 · 40 s] Esta tabla reúne las siete consultas. Ganó el ELA en 1967 y 1993, «Ninguna de las anteriores» en 1998 y la estadidad o el «Sí» desde 2012. Pero hay que leerla con cautela: cambiaron las preguntas, las opciones, los boicots y la forma de contar los votos en blanco. Por ejemplo, los porcentajes de 1993 y 1998 se calculan sobre el total de papeletas, y en 2012 hubo dos preguntas. Comparar porcentajes sin esas precisiones produce conclusiones engañosas.`,
+    notes: `[10:55–11:35 · 40 s] Esta tabla reúne las siete consultas. Ganó el ELA en 1967 y 1993, “Ninguna de las anteriores” en 1998 y la estadidad o el “Sí” desde 2012. Pero hay que leerla con cautela: cambiaron las preguntas, las opciones, los boicots y la forma de contar los votos en blanco. Por ejemplo, los porcentajes de 1993 y 1998 se calculan sobre el total de papeletas, y en 2012 hubo dos preguntas. Comparar porcentajes sin esas precisiones produce conclusiones engañosas.`,
   });
 }
 
@@ -586,7 +586,7 @@ Créditos de imágenes (no se leen en voz alta): Albizu Campos (c. 1916, DP); F.
     showValue: true, dataLabelPosition: "t", dataLabelFormatCode: '0"%"', dataLabelColor: NAVY,
     showLegend: false, showTitle: true, title: "Participación electoral (%)", titleColor: NAVY, objectName: "Gráfica participación",
   }));
-  T(s, "** Incluye «ELA soberano» (2012) y la opción combinada con independencia (2017). 2012: segunda pregunta. 1967 y 2020: participación aproximada.", { x: 7.85, y: 5.55, w: 4.9, h: 1.25, color: G3, valign: "top" });
+  T(s, "** Incluye “ELA soberano” (2012) y la opción combinada con independencia (2017). 2012: segunda pregunta. 1967 y 2020: participación aproximada.", { x: 7.85, y: 5.55, w: 4.9, h: 1.25, color: G3, valign: "top" });
   finish(s, {
     title: "Comparación histórica: gráficas de resultados y participación", time: "0:40", src: ["alv67", "alv93", "alv98", "alv12", "alv17", "cee20", "cee25", "wk67", "garrett24"],
     screen: ["Gráfica de barras apiladas de resultados por año", "Gráfica de línea de participación electoral", "Notas metodológicas"],
@@ -716,6 +716,7 @@ if (uncited.length) throw new Error("Referencias sin cita en las diapositivas: "
       }
     }
     if (/^ppt\/charts\/chart\d+\.xml$/.test(k)) zip.file(k, (await zip.file(k).async("string")).replace(/<a:latin typeface="Arial"/g, '<a:latin typeface="+mn-lt"'));
+    if (/^ppt\/slideMasters\/slideMaster\d+\.xml$/.test(k)) zip.file(k, (await zip.file(k).async("string")).replace(/<a:buChar char="»"\/>/g, "<a:buChar char=\"•\"/>"));
   }
   const out = new JSZip();
   for (const k of Object.keys(zip.files)) if (!zip.files[k].dir) out.file(k, await zip.file(k).async("uint8array"), { createFolders: false });
