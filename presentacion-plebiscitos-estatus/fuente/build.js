@@ -44,7 +44,7 @@ function T(s, text, o) {
   s.addText(text, opts);
 }
 function star(s, x, y, size, color) { s.addShape(pres.shapes.STAR_5_POINT, { x, y, w: size, h: size, fill: { color }, line: { color, width: 0 }, objectName: "Estrella" }); }
-function kicker(s, text, dark) { star(s, 0.6, 0.24, 0.24, RED); T(s, text, { x: 0.95, y: 0.22, w: 11, h: 0.3, bold: true, charSpacing: 2, color: dark ? SKY : BLUE }); }
+function kicker(s, text, dark) { T(s, text, { x: 0.6, y: 0.22, w: 11, h: 0.3, bold: true, charSpacing: 2, color: dark ? SKY : BLUE }); }
 function title(s, t) { s.addText(t, { placeholder: "title" }); }
 function box(s, o, name) { s.addShape(pres.shapes.RECTANGLE, Object.assign({ line: { color: o.fill ? o.fill.color : WHITE, width: 0 } }, o, { objectName: name || "Forma" })); }
 function fmt(n) { return n.toLocaleString("en-US"); }
@@ -90,8 +90,7 @@ function barChart(s, labels, values, colors, o) {
   s.addImage({ path: A("capitolio.jpg"), x: 6.6, y: 0, w: 6.733, h: 7.5, sizing: { type: "cover", w: 6.733, h: 7.5 }, altText: "Capitolio de Puerto Rico", objectName: "Foto Capitolio" });
   box(s, { x: 6.6, y: 6.7, w: 6.733, h: 0.8, fill: { color: NAVY, transparency: 25 } }, "Banda crédito");
   T(s, "Capitolio de Puerto Rico. Foto: Brad Clinesmith (2016), CC BY-SA 2.0, Wikimedia Commons.", { x: 6.8, y: 6.75, w: 6.4, h: 0.7, color: WHITE, valign: "middle" });
-  star(s, 0.7, 0.75, 0.32, RED);
-  T(s, "PRESENTACIÓN ACADÉMICA", { x: 1.15, y: 0.75, w: 5, h: 0.34, bold: true, charSpacing: 3, color: SKY });
+  T(s, "PRESENTACIÓN ACADÉMICA", { x: 0.7, y: 0.75, w: 5, h: 0.34, bold: true, charSpacing: 3, color: SKY });
   T(s, "Los plebiscitos de estatus político de Puerto Rico", { x: 0.7, y: 1.3, w: 5.7, h: 2.0, fontSize: 38, bold: true, color: WHITE, valign: "top" });
   T(s, "Evolución histórica desde la fundación del Estado Libre Asociado hasta la actualidad", { x: 0.7, y: 3.35, w: 5.6, h: 1.0, fontSize: 19, italic: true, color: SKY, valign: "top" });
   [["Estudiante", "Miguel A. Caraballo Rodríguez"], ["Curso", "POSC 355"], ["Profesor", "Jaime Darío Vélez Ramos"]].forEach((r, i) => {
@@ -653,8 +652,7 @@ Créditos de imágenes (no se leen en voz alta): Albizu Campos (c. 1916, DP); F.
     T(s, x[1], { x: X + 0.15, y: Y + 1.0, w: 2.75, h: 1.1, color: G4, valign: "top" });
   });
   box(s, { x: 6.95, y: 1.5, w: 5.8, h: 4.45, fill: { color: NAVY } }, "Reflexión");
-  star(s, 7.2, 1.7, 0.3, RED);
-  T(s, "REFLEXIÓN", { x: 7.6, y: 1.7, w: 4, h: 0.32, bold: true, charSpacing: 2, color: SKY });
+  T(s, "REFLEXIÓN", { x: 7.2, y: 1.7, w: 4, h: 0.32, bold: true, charSpacing: 2, color: SKY });
   T(s, "Una solución estable requeriría un proceso acordado con el Congreso, con definiciones aceptadas por todas las partes, alternativas constitucionalmente viables y una participación amplia que legitime el resultado.", { x: 7.2, y: 2.15, w: 5.35, h: 3.6, fontSize: 19, color: WHITE, valign: "top" });
   box(s, { x: 6.95, y: 6.05, w: 5.8, h: 0.7, fill: { color: RED } }, "Preguntas");
   T(s, "¿Preguntas?", { x: 7.2, y: 6.05, w: 5.4, h: 0.7, fontSize: 22, bold: true, color: WHITE, valign: "middle" });
