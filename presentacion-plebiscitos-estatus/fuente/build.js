@@ -93,14 +93,14 @@ function barChart(s, labels, values, colors, o) {
   T(s, "PRESENTACIÓN ACADÉMICA", { x: 0.7, y: 0.75, w: 5, h: 0.34, bold: true, charSpacing: 3, color: SKY });
   T(s, "Los plebiscitos de estatus político de Puerto Rico", { x: 0.7, y: 1.3, w: 5.7, h: 2.0, fontSize: 38, bold: true, color: WHITE, valign: "top" });
   T(s, "Evolución histórica desde la fundación del Estado Libre Asociado hasta la actualidad", { x: 0.7, y: 3.35, w: 5.6, h: 1.0, fontSize: 19, italic: true, color: SKY, valign: "top" });
-  [["Estudiante", "Miguel A. Caraballo Rodríguez"], ["Curso", "POSC 355"], ["Profesor", "Jaime Darío Vélez Ramos"]].forEach((r, i) => {
+  [["Estudiante", "Miguel A. Caraballo Rodríguez"], ["Curso", "POSC 355"], ["Profesor", "Jaime Darío Vélez Ramos"], ["Fecha", "2 de diciembre de 2026"]].forEach((r, i) => {
     const y = 4.75 + i * 0.48;
     T(s, r[0].toUpperCase(), { x: 0.7, y, w: 1.6, h: 0.4, bold: true, charSpacing: 2, color: RED === "" ? SKY : "F2A7B1", valign: "middle" });
     T(s, r[1], { x: 2.3, y, w: 4.1, h: 0.4, fontSize: 17, color: WHITE, valign: "middle", objectName: "Portada " + r[0] });
   });
   const notes = `[0:00–0:20 · 20 s] Buenos días. Mi nombre es Miguel A. Caraballo Rodríguez. Presento “Los plebiscitos de estatus político de Puerto Rico”, un recorrido desde la fundación del Estado Libre Asociado, en 1952, hasta hoy, para entender por qué la pregunta del estatus sigue abierta.`;
   s.addNotes(notes + "");
-  DOC.push({ n: 1, title: "Portada", screen: ["Título y subtítulo", "Estudiante (Miguel A. Caraballo Rodríguez), curso (POSC 355) y profesor (Jaime Darío Vélez Ramos)"], visual: "Fotografía del Capitolio de Puerto Rico (Brad Clinesmith, 2016, CC BY-SA 2.0).", notes, time: "0:20", cites: "Crédito de la imagen en pantalla." });
+  DOC.push({ n: 1, title: "Portada", screen: ["Título y subtítulo", "Estudiante (Miguel A. Caraballo Rodríguez), curso (POSC 355) profesor (Jaime Darío Vélez Ramos) y fecha (2 de diciembre de 2026)"], visual: "Fotografía del Capitolio de Puerto Rico (Brad Clinesmith, 2016, CC BY-SA 2.0).", notes, time: "0:20", cites: "Crédito de la imagen en pantalla." });
 }
 
 // =====================================================================
