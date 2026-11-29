@@ -487,15 +487,15 @@ Créditos de imágenes (no se leen en voz alta): Ferré, Gobierno de PR (1969, D
     ["sanchezvilella.jpg", "Roberto Sánchez Vilella", "Gobernador 1965–1969", "Gobernador durante el plebiscito de 1967"],
     ["hernandezcolon.jpg", "Rafael Hernández Colón", "Gobernador 1973–1977 y 1985–1993", "“Nuevo Pacto”; en 1991 buscó una consulta avalada por el Congreso"],
     ["calderon.jpg", "Sila María Calderón", "Gobernadora 2001–2005", "Primera mujer gobernadora; gobernó por el PPD"],
-    ["acevedo.jpg", "Aníbal Acevedo Vilá", "Comisionado 2001–2005; gobernador 2005–2009", "Defendió un ELA mejorado"],
+    ["acevedo.jpg", "Aníbal Acevedo Vilá", "Comisionado 2001–2005; gobernador 2005–2009", "Impulsó el “ELA soberano” (2007–2008), base de la libre asociación"],
     ["garciapadilla.jpg", "Alejandro García Padilla", "Gobernador 2013–2017", "Respaldó declarar “no concluyente” el resultado de 2012"],
   ], 0.6, 1.45, 12.15, 0.75, 0.8, true);
-  T(s, "Visiones internas: ELA actual frente a un ELA desarrollado o soberano.", { x: 0.6, y: 6.42, w: 12.1, h: 0.4, italic: true, color: SKY });
+  T(s, "Desde 1993, el PPD no ha respaldado ninguna consulta: sostiene que el PNP le impone la definición del ELA.", { x: 0.6, y: 6.42, w: 12.1, h: 0.4, italic: true, color: SKY });
   finish(s, {
-    title: "Principales líderes del movimiento estadolibrista", time: "0:40", dark: true, src: ["ep_munoz", "ep_rhc", "ep_gob", "nga_acevedo", "nga_sv", "garrett24"],
-    screen: ["Tabla de seis líderes con fotografía, trayectoria y aportación", "Nota sobre visiones internas del ELA"],
+    title: "Principales líderes del movimiento estadolibrista", time: "0:40", dark: true, src: ["ep_munoz", "ep_rhc", "ep_gob", "nga_acevedo", "nga_sv", "wk_sob", "garrett24"],
+    screen: ["Tabla de seis líderes con fotografía, trayectoria y aportación", "Nota sobre la posición del PPD ante las consultas desde 1993"],
     visual: "Tabla de líderes con retratos.",
-    notes: `[9:30–10:10 · 40 s] En el estadolibrismo, Luis Muñoz Marín fundó el PPD en 1938 y fue el arquitecto del ELA. Roberto Sánchez Vilella gobernaba durante el plebiscito de 1967. Rafael Hernández Colón propuso el “Nuevo Pacto” y, en 1991, buscó una consulta avalada por el Congreso. Sila María Calderón fue la primera mujer gobernadora. Aníbal Acevedo Vilá defendió un ELA mejorado, y Alejandro García Padilla respaldó declarar no concluyente el resultado de 2012. Dentro del movimiento coexisten dos visiones: conservar el ELA actual o desarrollarlo hacia mayor soberanía.
+    notes: `[9:30–10:10 · 40 s] En el estadolibrismo, Luis Muñoz Marín fundó el PPD en 1938 y fue el arquitecto del ELA. Roberto Sánchez Vilella gobernaba durante el plebiscito de 1967. Rafael Hernández Colón propuso el “Nuevo Pacto” y, en 1991, buscó una consulta avalada por el Congreso. Sila María Calderón fue la primera mujer gobernadora. Aníbal Acevedo Vilá impulsó en 2007 y 2008 el ELA soberano, antecedente de la libre asociación, y Alejandro García Padilla respaldó declarar no concluyente el resultado de 2012. Además, desde 1993 el PPD no ha respaldado ninguna consulta, porque sostiene que el PNP le impone la definición del ELA.
 
 Créditos de imágenes (no se leen en voz alta): Muñoz Marín, M. S. Trikosko (1960, Biblioteca del Congreso, DP); Sánchez Vilella (1958, DP); Hernández Colón, Gobierno de PR (1973, DP); Calderón, R. D. Ward, Departamento de Defensa (2001, DP); Acevedo Vilá, Cámara de Representantes de EE. UU. (DP); García Padilla, retrato oficial (DP); vía Wikimedia Commons.`,
   });
@@ -516,14 +516,15 @@ Créditos de imágenes (no se leen en voz alta): Muñoz Marín, M. S. Trikosko (
   T(s, "LIBRE ASOCIACIÓN", { x: 8.65, y: 1.55, w: 3.9, h: 0.32, bold: true, charSpacing: 2, color: OPT.LA === "" ? BLUE : "8A6D0E" });
   T(s, [
     { text: "Opción en 1998 (0.3 %), 2012 (“ELA soberano”, 33.3 %) y 2024 (29.57 %).", options: { bullet: true, breakLine: true } },
-    { text: "Exponentes: Movimiento Unión Soberanista (2010–2012) y la Alianza pro Libre Asociación Soberana (ALAS).", options: { bullet: true, breakLine: true } },
+    { text: "Origen: Aníbal Acevedo Vilá (PPD) la impulsó como “ELA soberano” en 2007–2008; luego, el Movimiento Unión Soberanista y ALAS.", options: { bullet: true, breakLine: true } },
+    { text: "El PIP no la ha defendido: busca la independencia plena. Solo hay expresiones de Rubén Berríos.", options: { bullet: true, breakLine: true } },
     { text: "Diferencia: ambas son soberanas; la libre asociación mantiene un pacto con EE. UU.", options: { bullet: true } },
   ], { x: 8.65, y: 1.95, w: 3.95, h: 4.5, color: NAVY, valign: "top", paraSpaceAfter: 8 });
   finish(s, {
-    title: "Líderes del independentismo y de la libre asociación", time: "0:45", src: ["ep_1950", "ep_gcg", "ep_vieques", "wk_martin", "wk_mls", "cee24g", "wk_mus", "wapa13"],
-    screen: ["Tabla de seis líderes independentistas", "Recuadro de libre asociación: votos, exponentes y diferencias"],
+    title: "Líderes del independentismo y de la libre asociación", time: "0:45", src: ["ep_1950", "ep_gcg", "ep_vieques", "wk_martin", "wk_mls", "cee24g", "wk_sob", "wk_mus", "wapa13"],
+    screen: ["Tabla de seis líderes independentistas", "Recuadro de libre asociación: votos, origen en el PPD, posición del PIP y diferencias"],
     visual: "Tabla de líderes con retratos (las fotografías de Concepción de Gracia y Berríos fueron aportadas por el estudiante).",
-    notes: `[10:10–10:55 · 45 s] En el independentismo distingo precursores y participantes. Pedro Albizu Campos, líder del Partido Nacionalista, encabezó la insurrección de 1950 y no participó en plebiscitos. Gilberto Concepción de Gracia fundó el PIP en 1946. Rubén Berríos lo presidió durante décadas y practicó la desobediencia civil en Culebra y Vieques. Fernando Martín y María de Lourdes Santiago han sido figuras legislativas del partido, y Juan Dalmau obtuvo 30.77 % como candidato a gobernador en 2024. La libre asociación, en cambio, busca soberanía con un pacto con Estados Unidos; la promovieron grupos como el Movimiento Unión Soberanista y ALAS.
+    notes: `[10:10–10:55 · 45 s] En el independentismo distingo precursores y participantes. Pedro Albizu Campos, líder del Partido Nacionalista, encabezó la insurrección de 1950 y no participó en plebiscitos. Gilberto Concepción de Gracia fundó el PIP en 1946. Rubén Berríos lo presidió durante décadas y practicó la desobediencia civil en Culebra y Vieques. Fernando Martín y María de Lourdes Santiago han sido figuras legislativas del partido, y Juan Dalmau obtuvo 30.77 % como candidato a gobernador en 2024. La libre asociación busca soberanía con un pacto con Estados Unidos. No la ha defendido el PIP, que aspira a la independencia plena; la impulsó Aníbal Acevedo Vilá como ELA soberano en 2007 y 2008, y luego el Movimiento Unión Soberanista y ALAS.
 
 Créditos de imágenes (no se leen en voz alta): Albizu Campos (c. 1916, DP); F. Martín, Robbs237 (2023, CC BY-SA 4.0); M. de L. Santiago y J. Dalmau, Senado de Puerto Rico (DP); vía Wikimedia Commons. G. Concepción de Gracia y R. Berríos Martínez: fotografías aportadas por el estudiante para uso educativo; fuente original no identificada.`,
   });
@@ -605,7 +606,7 @@ Créditos de imágenes (no se leen en voz alta): Albizu Campos (c. 1916, DP); F.
   T(s, "MARCO JURÍDICO", { x: 0.8, y: 1.55, w: 4.8, h: 0.32, bold: true, charSpacing: 2, color: SKY });
   T(s, [
     { text: "Art. IV, § 3: el Congreso gobierna los territorios y admite estados.", options: { bullet: true, breakLine: true } },
-    { text: "Downes v. Bidwell (1901): territorio no incorporado.", options: { bullet: true, breakLine: true } },
+    { text: "Downes v. Bidwell (1901): un Tribunal Supremo dividido (5–4) creó la doctrina del territorio no incorporado.", options: { bullet: true, breakLine: true } },
     { text: "Sánchez Valle (2016): la fuente última del poder de Puerto Rico es el Congreso.", options: { bullet: true, breakLine: true } },
     { text: "PROMESA (2016): Junta de Supervisión Fiscal.", options: { bullet: true, breakLine: true } },
     { text: "Plebiscitos locales: no vinculantes.", options: { bullet: true } },
@@ -627,7 +628,7 @@ Créditos de imágenes (no se leen en voz alta): Albizu Campos (c. 1916, DP); F.
     title: "Papel del Congreso de EE. UU. y situación actual", time: "0:45", dark: true, src: ["const", "downes", "sanchezvalle", "promesa", "crs13", "garrett24", "metro26"],
     screen: ["Marco jurídico: art. IV § 3, Downes v. Bidwell, Sánchez Valle, PROMESA, carácter no vinculante", "Votaciones en la Cámara (1998, 2010, 2022)", "Obstáculos y situación de 2026"],
     visual: "Barras de votaciones de la Cámara federal; recuadros de marco jurídico y actualidad.",
-    notes: `[12:15–13:00 · 45 s] Todo converge en Washington. La Constitución federal da al Congreso poder sobre los territorios y la facultad de admitir estados; por eso, las consultas locales no son vinculantes. La jurisprudencia lo confirma: desde los Casos Insulares, como Downes contra Bidwell, hasta Puerto Rico contra Sánchez Valle, de 2016, donde el Tribunal Supremo concluyó que la fuente última de la autoridad de Puerto Rico es el Congreso. La Cámara aprobó proyectos en 1998, 2010 y 2022, pero el Senado nunca los votó. En octubre de 2026, la gobernadora firmó una solicitud formal de admisión que todavía requiere acción del Congreso.`,
+    notes: `[12:15–13:00 · 45 s] Todo converge en Washington. La Constitución federal da al Congreso poder sobre los territorios y la facultad de admitir estados; por eso, las consultas locales no son vinculantes. La condición de territorio no incorporado no la fijó el Congreso: surgió de decisiones divididas del Tribunal Supremo, los Casos Insulares, como Downes contra Bidwell, de 1901. En Puerto Rico contra Sánchez Valle, de 2016, el Tribunal Supremo concluyó que la fuente última de la autoridad de Puerto Rico es el Congreso. La Cámara aprobó proyectos en 1998, 2010 y 2022, pero el Senado nunca los votó. En octubre de 2026, la gobernadora firmó una solicitud formal de admisión que todavía requiere acción del Congreso.`,
   });
 }
 

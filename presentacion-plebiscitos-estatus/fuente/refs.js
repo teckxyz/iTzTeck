@@ -43,6 +43,7 @@ const REFS = [
   R("wk_martin", "“Fernando Martín García”, 2026", [["Fernando Martín García. (2026). En ", 0], ["Wikipedia", 1], [". ", 0]], "https://en.wikipedia.org/wiki/Fernando_Mart%C3%ADn_Garc%C3%ADa"),
   R("wk_mls", "“María de Lourdes Santiago”, 2026", [["María de Lourdes Santiago. (2026). En ", 0], ["Wikipedia", 1], [". ", 0]], "https://en.wikipedia.org/wiki/Mar%C3%ADa_de_Lourdes_Santiago"),
   R("wk_mus", "“Movimiento Unión Soberanista”, 2026", [["Movimiento Unión Soberanista. (2026). En ", 0], ["Wikipedia", 1], [". ", 0]], "https://en.wikipedia.org/wiki/Movimiento_Uni%C3%B3n_Soberanista"),
+  R("wk_sob", "“Sovereigntism (Puerto Rico)”, 2026", [["Sovereigntism (Puerto Rico). (2026). En ", 0], ["Wikipedia", 1], [". ", 0]], "https://en.wikipedia.org/wiki/Sovereigntism_(Puerto_Rico)"),
 ];
 const norm = (r) => r.parts.map((p) => p[0]).join("").replace("(s.f.", "(0000").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 REFS.sort((a, b) => (norm(a) < norm(b) ? -1 : norm(a) > norm(b) ? 1 : 0));
