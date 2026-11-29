@@ -495,7 +495,7 @@ Créditos de imágenes (no se leen en voz alta): Ferré, Gobierno de PR (1969, D
     title: "Principales líderes del movimiento estadolibrista", time: "0:40", dark: true, src: ["ep_munoz", "ep_rhc", "ep_gob", "nga_acevedo", "nga_sv", "wk_sob", "garrett24"],
     screen: ["Tabla de seis líderes con fotografía, trayectoria y aportación", "Nota sobre la posición del PPD ante las consultas desde 1993"],
     visual: "Tabla de líderes con retratos.",
-    notes: `[9:30–10:10 · 40 s] En el estadolibrismo, Luis Muñoz Marín fundó el PPD en 1938 y fue el arquitecto del ELA. Roberto Sánchez Vilella gobernaba durante el plebiscito de 1967. Rafael Hernández Colón propuso el “Nuevo Pacto” y, en 1991, buscó una consulta avalada por el Congreso. Sila María Calderón fue la primera mujer gobernadora. Aníbal Acevedo Vilá impulsó en 2007 y 2008 el ELA soberano, antecedente de la libre asociación, y Alejandro García Padilla respaldó declarar no concluyente el resultado de 2012. Además, desde 1993 el PPD no ha respaldado ninguna consulta, porque sostiene que el PNP le impone la definición del ELA.
+    notes: `[9:30–10:10 · 40 s] En el estadolibrismo, Muñoz Marín fundó el PPD en 1938 y fue el arquitecto del ELA. Sánchez Vilella gobernaba durante el plebiscito de 1967. Hernández Colón propuso el “Nuevo Pacto” y, en 1991, buscó una consulta avalada por el Congreso. Sila María Calderón fue la primera mujer gobernadora. Acevedo Vilá impulsó en 2007 y 2008 el ELA soberano, antecedente de la libre asociación, y García Padilla respaldó declarar no concluyente el resultado de 2012. Desde 1993, el PPD no ha respaldado ninguna consulta: sostiene que el PNP le impone la definición del ELA.
 
 Créditos de imágenes (no se leen en voz alta): Muñoz Marín, M. S. Trikosko (1960, Biblioteca del Congreso, DP); Sánchez Vilella (1958, DP); Hernández Colón, Gobierno de PR (1973, DP); Calderón, R. D. Ward, Departamento de Defensa (2001, DP); Acevedo Vilá, Cámara de Representantes de EE. UU. (DP); García Padilla, retrato oficial (DP); vía Wikimedia Commons.`,
   });
@@ -524,7 +524,7 @@ Créditos de imágenes (no se leen en voz alta): Muñoz Marín, M. S. Trikosko (
     title: "Líderes del independentismo y de la libre asociación", time: "0:45", src: ["ep_1950", "ep_gcg", "ep_vieques", "wk_martin", "wk_mls", "cee24g", "wk_sob", "wk_mus", "wapa13"],
     screen: ["Tabla de seis líderes independentistas", "Recuadro de libre asociación: votos, origen en el PPD, posición del PIP y diferencias"],
     visual: "Tabla de líderes con retratos (las fotografías de Concepción de Gracia y Berríos fueron aportadas por el estudiante).",
-    notes: `[10:10–10:55 · 45 s] En el independentismo distingo precursores y participantes. Pedro Albizu Campos, líder del Partido Nacionalista, encabezó la insurrección de 1950 y no participó en plebiscitos. Gilberto Concepción de Gracia fundó el PIP en 1946. Rubén Berríos lo presidió durante décadas y practicó la desobediencia civil en Culebra y Vieques. Fernando Martín y María de Lourdes Santiago han sido figuras legislativas del partido, y Juan Dalmau obtuvo 30.77 % como candidato a gobernador en 2024. La libre asociación busca soberanía con un pacto con Estados Unidos. No la ha defendido el PIP, que aspira a la independencia plena; la impulsó Aníbal Acevedo Vilá como ELA soberano en 2007 y 2008, y luego el Movimiento Unión Soberanista y ALAS.
+    notes: `[10:10–10:55 · 45 s] En el independentismo distingo precursores y participantes. Pedro Albizu Campos, del Partido Nacionalista, encabezó la insurrección de 1950 y no participó en plebiscitos. Gilberto Concepción de Gracia fundó el PIP en 1946. Rubén Berríos lo presidió durante décadas y practicó la desobediencia civil en Culebra y Vieques. Fernando Martín y María de Lourdes Santiago han sido legisladores del partido, y Juan Dalmau obtuvo 30.77 % en 2024. La libre asociación, en cambio, no la ha defendido el PIP, que aspira a la independencia plena; la impulsó Acevedo Vilá como ELA soberano en 2007 y 2008, y luego el Movimiento Unión Soberanista y ALAS.
 
 Créditos de imágenes (no se leen en voz alta): Albizu Campos (c. 1916, DP); F. Martín, Robbs237 (2023, CC BY-SA 4.0); M. de L. Santiago y J. Dalmau, Senado de Puerto Rico (DP); vía Wikimedia Commons. G. Concepción de Gracia y R. Berríos Martínez: fotografías aportadas por el estudiante para uso educativo; fuente original no identificada.`,
   });
@@ -628,7 +628,7 @@ Créditos de imágenes (no se leen en voz alta): Albizu Campos (c. 1916, DP); F.
     title: "Papel del Congreso de EE. UU. y situación actual", time: "0:45", dark: true, src: ["const", "downes", "sanchezvalle", "promesa", "crs13", "garrett24", "metro26"],
     screen: ["Marco jurídico: art. IV § 3, Downes v. Bidwell, Sánchez Valle, PROMESA, carácter no vinculante", "Votaciones en la Cámara (1998, 2010, 2022)", "Obstáculos y situación de 2026"],
     visual: "Barras de votaciones de la Cámara federal; recuadros de marco jurídico y actualidad.",
-    notes: `[12:15–13:00 · 45 s] Todo converge en Washington. La Constitución federal da al Congreso poder sobre los territorios y la facultad de admitir estados; por eso, las consultas locales no son vinculantes. La condición de territorio no incorporado no la fijó el Congreso: surgió de decisiones divididas del Tribunal Supremo, los Casos Insulares, como Downes contra Bidwell, de 1901. En Puerto Rico contra Sánchez Valle, de 2016, el Tribunal Supremo concluyó que la fuente última de la autoridad de Puerto Rico es el Congreso. La Cámara aprobó proyectos en 1998, 2010 y 2022, pero el Senado nunca los votó. En octubre de 2026, la gobernadora firmó una solicitud formal de admisión que todavía requiere acción del Congreso.`,
+    notes: `[12:15–13:00 · 45 s] Todo converge en Washington. La Constitución federal da al Congreso poder sobre los territorios y la facultad de admitir estados; por eso, las consultas locales no son vinculantes. La condición de territorio no incorporado no la fijó el Congreso: surgió de decisiones divididas del Tribunal Supremo, como Downes contra Bidwell, de 1901. Y en Sánchez Valle, de 2016, el Tribunal concluyó que la fuente última de la autoridad de Puerto Rico es el Congreso. La Cámara aprobó proyectos en 1998, 2010 y 2022, pero el Senado nunca los votó. En octubre de 2026, la gobernadora firmó una nueva solicitud de admisión.`,
   });
 }
 
@@ -653,17 +653,17 @@ Créditos de imágenes (no se leen en voz alta): Albizu Campos (c. 1916, DP); F.
     T(s, x[1], { x: X + 0.15, y: Y + 1.0, w: 2.75, h: 1.1, color: G4, valign: "top" });
   });
   box(s, { x: 6.95, y: 1.5, w: 5.8, h: 4.45, fill: { color: NAVY } }, "Reflexión");
-  T(s, "REFLEXIÓN", { x: 7.2, y: 1.7, w: 4, h: 0.32, bold: true, charSpacing: 2, color: SKY });
-  T(s, "Una solución estable requeriría un proceso acordado con el Congreso, con definiciones aceptadas por todas las partes, alternativas constitucionalmente viables y una participación amplia que legitime el resultado.", { x: 7.2, y: 2.15, w: 5.35, h: 3.6, fontSize: 19, color: WHITE, valign: "top" });
+  T(s, "MI POSTURA", { x: 7.2, y: 1.7, w: 4, h: 0.32, bold: true, charSpacing: 2, color: SKY });
+  T(s, "Una solución estable requeriría un proceso acordado con el Congreso, con definiciones aceptadas por todas las partes, alternativas constitucionalmente viables y una participación amplia. Sin esas condiciones, como en 1998, 2012 y 2017, los resultados se disputaron.", { x: 7.2, y: 2.15, w: 5.35, h: 3.6, fontSize: 19, color: WHITE, valign: "top" });
   box(s, { x: 6.95, y: 6.05, w: 5.8, h: 0.7, fill: { color: RED } }, "Preguntas");
   T(s, "¿Preguntas?", { x: 7.2, y: 6.05, w: 5.4, h: 0.7, fontSize: 22, bold: true, color: WHITE, valign: "middle" });
   finish(s, {
     title: "Conclusión", time: "1:45", src: ["alv67", "cee25", "garrett24"],
-    screen: ["Cuatro hallazgos", "Reflexión sobre el futuro", "Invitación a preguntas"],
+    screen: ["Cuatro hallazgos", "Postura fundamentada sobre el futuro", "Invitación a preguntas"],
     visual: "Tarjetas de hallazgos y recuadro de reflexión.",
     notes: `[13:00–14:45 · 1 min 45 s] Para concluir, sintetizo cuatro hallazgos. Primero, las preferencias han cambiado: el ELA pasó de ganar con 60 % en 1967 a quedar excluido de la papeleta en 2024, mientras la estadidad es la opción individual más votada desde 2012. Segundo, ningún resultado ha sido indiscutible: boicots, votos en blanco y papeletas distintas han permitido lecturas opuestas del mismo plebiscito. Tercero, el apoyo a la libre asociación y a la independencia en 2024 muestra que el debate ya no es solo entre ELA y estadidad. Y cuarto, la decisión final no está en San Juan, sino en el Congreso, que hasta hoy no ha aprobado un proceso vinculante.
 
-Mi reflexión es que el futuro dependerá menos de una nueva consulta local que de un proceso acordado entre Puerto Rico y el Congreso: con definiciones aceptadas por todas las partes, alternativas constitucionalmente viables y una participación amplia que legitime el resultado. Mientras eso no ocurra, los plebiscitos seguirán siendo, sobre todo, termómetros de la opinión pública. Muchas gracias; con gusto contestaré sus preguntas.`,
+Mi postura es que el futuro dependerá menos de una nueva consulta local que de un proceso acordado entre Puerto Rico y el Congreso: con definiciones aceptadas por todas las partes, alternativas constitucionalmente viables y una participación amplia que legitime el resultado. La evidencia lo sostiene: cuando faltaron esas condiciones, como en 1998, 2012 y 2017, los resultados se disputaron y el Congreso no actuó. Mientras eso no ocurra, los plebiscitos seguirán siendo, sobre todo, termómetros de la opinión pública. Muchas gracias; con gusto contestaré sus preguntas.`,
   });
 }
 
@@ -713,9 +713,10 @@ if (uncited.length) throw new Error("Referencias sin cita en las diapositivas: "
         x = x.replace(/(<p:cNvPr id="\d+" name="Referencias APA[\s\S]*?<\/p:sp>)/g, (sp) => sp.replace(/<a:pPr([^>]*?)indent="0" marL="0"/g, '<a:pPr$1indent="-274320" marL="274320"').replace(/<a:p><a:r>/g, '<a:p><a:pPr marL="274320" indent="-274320"/><a:r>'));
         zip.file(k, x);
       }
+      if (x.includes('<a:buChar')) zip.file(k, (await zip.file(k).async("string")).replace(/<a:buFont [^>]*\/>/g, "").replace(/<a:buChar /g, '<a:buFont typeface="Calibri"/><a:buChar '));
     }
     if (/^ppt\/charts\/chart\d+\.xml$/.test(k)) zip.file(k, (await zip.file(k).async("string")).replace(/<a:latin typeface="Arial"/g, '<a:latin typeface="+mn-lt"'));
-    if (/^ppt\/slideMasters\/slideMaster\d+\.xml$/.test(k)) zip.file(k, (await zip.file(k).async("string")).replace(/<a:buChar char="»"\/>/g, "<a:buChar char=\"•\"/>"));
+    if (/^ppt\/slideMasters\/slideMaster\d+\.xml$/.test(k)) zip.file(k, (await zip.file(k).async("string")).replace(/<a:buChar char="»"\/>/g, "<a:buChar char=\"•\"/>").replace(/<a:buFont typeface="Arial"[^>]*\/>/g, '<a:buFont typeface="Calibri"/>'));
   }
   const out = new JSZip();
   for (const k of Object.keys(zip.files)) if (!zip.files[k].dir) out.file(k, await zip.file(k).async("uint8array"), { createFolders: false });
